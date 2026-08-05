@@ -1,0 +1,6 @@
+{
+  "name": "Alerta Sísmica Avanzada",
+  "description": "Sistema de alerta temprana, monitoreo sísmico en tiempo real con datos de USGS, simulador de ondas P/S e IA de emergencias.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
